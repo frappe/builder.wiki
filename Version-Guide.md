@@ -1,0 +1,1 @@
+All the stable releases are done via **master** branch as of now and development on **develop** branch. We'll have more Frappe Framework specific versioning if the features introduced in Builder get's dependant on specific version of Frappe Framework
